@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ghana-gold: #D4A017;
+  --color-ghana-green: #2E8B57;
+  --color-ghana-red: #C41E3A;
+  --color-ghana-cream: #FDF5E6;
+  --color-ghana-brown: #2C1A0E;
+  --color-ghana-black: #1A1A1A;
+  --color-background: #FDF5E6;
+  --color-foreground: #2C1A0E;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--color-ghana-cream);
+  color: var(--color-ghana-brown);
+  font-family: var(--font-sans, Arial, sans-serif);
+}
